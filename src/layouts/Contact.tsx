@@ -1,4 +1,4 @@
-import { ArrowUpRight, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowUpRight, Github, Mail } from "lucide-react";
 import { useTranslation } from "../i18n.tsx";
 import { useReveal } from "../hooks/useReveal.ts";
 
@@ -7,11 +7,6 @@ const contactMethods = [
     name: "Email",
     link: "https://formsubmit.co/el/dobuye",
     Icon: Mail,
-  },
-  {
-    name: "LinkedIn",
-    link: "https://www.linkedin.com/in/isaac-842886255/",
-    Icon: Linkedin,
   },
   {
     name: "GitHub",
@@ -80,7 +75,7 @@ const Contact = () => {
           ref={panelRef}
           className="reveal-scale w-full rounded-[2rem] border border-foam/10 bg-abyss/20 p-3 sm:rounded-[2.5rem] sm:p-5"
         >
-          <div className="grid w-full grid-cols-1 gap-3 sm:gap-4 md:grid-cols-3">
+          <div className="grid w-full grid-cols-1 gap-3 sm:gap-4 md:grid-cols-2">
             {contactMethods.map((method, index) => (
               <ContactLink key={method.name} method={method} index={index} />
             ))}
