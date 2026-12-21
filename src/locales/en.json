@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Isaac Wu | Project Management, Tech & AI",
-    "description": "Isaac Wu — cross-border project coordination, web development and AI-assisted work: selected projects, and the tools built along the way."
+    "description": "Isaac Wu — cross-border project coordination, web development and AI automation: selected projects, and the tools built along the way."
   },
   "nav": {
     "about": "About",
@@ -28,7 +28,7 @@
     "intro": "Hello, I'm <1>Isaac Wu</1>. My career runs through airline operations, international sales and software project management, with two years of web development studies in Canada in between. Most of my work has been the same job in different clothes: turn a vague requirement into steps a team can follow, then build it together.",
     "story": "As a project manager I kept thinking I should understand engineering better. So I went to study how to code — and found that the hard part is usually not the code. It is asking the right questions, putting a schedule on paper and getting everyone moving in the same direction. That is still how I approach a problem: agree on what needs solving first, then pick the tool.",
     "nowLabel": "Right now",
-    "now": "Lately the daily chores go to a self-hosted Hermes Agent: it backs up my memory store every day, runs the scheduled jobs, looks after the search service I host myself, and writes down what it learned from each mess it had to clean up. The hours it gives back go into the part I enjoy most — turning an idea into a small tool that actually works.",
+    "now": "Lately the daily chores go to a self-hosted Hermes Agent: it backs up my memory store every day, runs the scheduled jobs, looks after the search service I host myself, and writes down what it learned from each mess it had to clean up. The same machine also runs OCR, speech-to-text and text-to-speech services. The hours it gives back go into small tools that actually work — a movement checker that reads a squat or deadlift video, or a PWA that adds up the sushi plates before the bill arrives.",
     "quote1": "\"The roles look scattered, ",
     "quote2": "but they are linked end to end",
     "quote3": " — all of them about turning a need into something that works.\""
